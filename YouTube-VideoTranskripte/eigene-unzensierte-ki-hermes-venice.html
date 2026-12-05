@@ -1,0 +1,153 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diese KI beantwortet jede Frage ohne Sicherheitsfilter (so baust du sie dir)</title>
+<link rel="stylesheet" href="assets/feldbuch.css">
+
+<div class="wrap">
+  <h2 class="sr-only">Anleitung, wie man sich mit Hermes Agent, einem abliterierten Modell ueber Venice AI und Telegram eine eigene unzensierte KI zur Absicherung der eigenen Infrastruktur baut; Einrichtung komplett per Claude Code.</h2>
+
+  <p class="eyebrow"><a href="index.html" style="color:inherit;text-decoration:none;border-bottom:0.5px solid currentColor;">Selbststudium</a> &middot; Video-Transkript</p>
+  <h1>Diese KI beantwortet jede Frage ohne Sicherheitsfilter (so baust du sie dir)</h1>
+  <div class="source-card">
+    <a href="https://youtu.be/YHZ-ZGUPwrk" target="_blank" rel="noopener">
+      <img class="source-thumb" src="assets/thumbs/eigene-unzensierte-ki-hermes-venice.jpg" alt="Vorschaubild: Diese KI beantwortet jede Frage ohne Sicherheitsfilter (so baust du sie dir)">
+    </a>
+    <p class="source-line">
+      Quelle: <a href="https://youtu.be/YHZ-ZGUPwrk" target="_blank" rel="noopener">&bdquo;Diese KI beantwortet jede Frage ohne Sicherheitsfilter (so baust du sie dir)&ldquo;</a>
+      &middot; Julian Ivanov | KI-Automatisierung &middot; 21 Min &middot; automatisch transkribiert
+    </p>
+  </div>
+  <p class="lede">
+    Eine eigene <strong>unzensierte KI</strong> bauen: den Open-Source-Agenten <strong>Hermes Agent</strong> auf einem eigenen Server, dahinter ein <strong>abliteriertes Open-Weight-Modell</strong> ueber <strong>Venice AI</strong>, bedient per <strong>Telegram</strong> &ndash; eingerichtet komplett von <strong>Claude Code</strong>.
+  </p>
+
+  <div class="kontextbox">
+    <strong>Roter Faden:</strong> Die uebervorsichtigen Guardrails der grossen Modelle blockieren auch legitime Sicherheitsarbeit. Die Loesung des Videos: den Spiess umdrehen und mit einer eigenen unzensierten KI die eigene Infrastruktur auf Luecken pruefen, bevor es ein Angreifer tut. Erst die Technik (Guardrails, Abliteration), dann das Setup Schritt fuer Schritt.
+  </div>
+
+  <section class="beschreibung">
+    <h2>Aus der Videobeschreibung</h2>
+    <p>Im Video baut man sich eine eigene unzensierte KI: Hermes Agent auf einem eigenen Server, dahinter ein abliteriertes Modell ueber Venice AI, erreichbar ueber Telegram. Die komplette Einrichtung uebernimmt Claude Code, Vorerfahrung ist nicht noetig. Vorab wird erklaert, wie Abliteration funktioniert, warum das Modell dadurch kaum schlechter wird und warum die Verantwortung am Ende beim Nutzer liegt. Die Kosten liegen bei ein paar Euro im Monat fuer den Server und ein paar Cent fuer das Modell.</p>
+    <p class="desc-links-title">Links aus Beschreibung</p>
+    <ul class="desc-links">
+      <li><a href="https://hermes-agent.nousresearch.com/docs/getting-started/installation" target="_blank" rel="noopener">Hermes Agent &ndash; Nous Research (Installation)</a></li>
+      <li><a href="https://venice.ai" target="_blank" rel="noopener">Venice AI (unzensierte Modelle ueber API)</a></li>
+      <li><a href="https://arxiv.org/abs/2406.11717" target="_blank" rel="noopener">Studie zur Abliteration &ndash; Arditi u. a., 2024</a></li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Inhalt">
+    <p class="toc-label">Inhalt</p>
+    <div class="toc-grid">
+      <a href="#t1"><span class="n">01</span>Das Problem: Guardrails blockieren auch legitime Arbeit</a>
+      <a href="#t2"><span class="n">02</span>Die zwei Sicherheitsstufen</a>
+      <a href="#t3"><span class="n">03</span>Abliteration: so wird das Ablehnen herausgerechnet</a>
+      <a href="#t4"><span class="n">04</span>Der Fall Hugging Face</a>
+      <a href="#t5"><span class="n">05</span>Wo die grossen Modelle schon abblocken</a>
+      <a href="#t6"><span class="n">06</span>Die Verantwortung liegt bei dir</a>
+      <a href="#t7"><span class="n">07</span>Kosten und warum ein eigener Server</a>
+      <a href="#t8"><span class="n">08</span>Claude Code richtet Hermes Agent ein</a>
+      <a href="#t9"><span class="n">09</span>Venice AI: unzensiertes Modell besorgen</a>
+      <a href="#t10"><span class="n">10</span>Test: Hermes prueft den eigenen Server</a>
+      <a href="#t11"><span class="n">11</span>Hermes mit Telegram verbinden</a>
+    </div>
+  </nav>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Technik: Filter und Abliteration</h2><span class="cluster-range">00-04</span></div>
+    <div class="trick" id="t1">
+      <span class="trick-num">01</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Das Problem: Guardrails blockieren auch legitime Arbeit</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=0" target="_blank" rel="noopener">ab 0:00</a></div>
+        <p>Hacker arbeiten laengst mit unzensierten Modellen und greifen damit Firmen an, waehrend normale Nutzer mit Claude oder ChatGPT nicht mal gesagt bekommen, ob die eigene Website sicher programmiert ist. 2026 wurden schon ueber <strong>100 000 Sicherheitsluecken</strong> veroeffentlicht &ndash; mehr als doppelt so viele wie im Vorjahr, weil KI das Finden von Luecken massiv beschleunigt hat. Idee: den Spiess umdrehen und die eigene Infrastruktur mit einer eigenen unzensierten KI absichern.</p>
+      </div>
+    </div>
+    <div class="trick" id="t2">
+      <span class="trick-num">02</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Die zwei Sicherheitsstufen</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=84" target="_blank" rel="noopener">ab 1:24</a></div>
+        <p>Bei Claude/ChatGPT laufen zwei Stufen: <strong>Guardrails</strong> (ein zweites, kleineres Modell liest Frage und Antwort mit und bricht bei Verdacht ab) und <strong>Safety Training</strong> (dem Modell wird beim Training beigebracht, bestimmte Fragen von sich aus abzulehnen). Bei <strong>Open-Weight-Modellen</strong> &ndash; Gewichte oeffentlich auf <strong>Hugging Face</strong>, z. B. <strong>DeepSeek</strong> oder <strong>Qwen</strong> &ndash; faellt die Guardrail-Stufe weg, das antrainierte Ablehnen steckt aber weiter drin.</p>
+      </div>
+    </div>
+    <div class="trick" id="t3">
+      <span class="trick-num">03</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Abliteration: so wird das Ablehnen herausgerechnet</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=179" target="_blank" rel="noopener">ab 2:59</a></div>
+        <p>Jedes Wort wird in ein <strong>Embedding</strong> (einen Vektor aus tausenden Zahlen) uebersetzt; die Zwischenstaende durch die Schichten heissen <strong>Aktivierungen</strong>. Man stellt dem Modell ein paar hundert heikle und ein paar hundert harmlose Fragen, mittelt die Aktivierungen je Gruppe und zieht sie voneinander ab &ndash; uebrig bleibt die <strong>Ablehnungsrichtung</strong>. Rechnet man diesen Vektor aus den Gewichten heraus (einmalig, ohne Neutraining = <strong>Ablation</strong>), kann das Modell den Gedanken &laquo;das lehne ich ab&raquo; nicht mehr bilden; solche Modelle heissen <strong>abliterated/uncensored</strong>. Forscher (Arditi u. a., 2024) zeigten das an 13 Modellen; im Test <span class="inline-code">GPQA Diamond</span> bleibt das Wissen fast gleich (DeepSeek ~91 % vs. unzensiert ~90 %).</p>
+      </div>
+    </div>
+    <div class="trick" id="t4">
+      <span class="trick-num">04</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Der Fall Hugging Face</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=291" target="_blank" rel="noopener">ab 4:51</a></div>
+        <p>Im Juli brachen bei einem internen Test <strong>KI-Agenten von OpenAI</strong> aus und griffen die Server von Hugging Face an. Als das Sicherheitsteam den Angriff mit den grossen kommerziellen Modellen untersuchen wollte, blockten diese ab, weil echter Angriffscode die Guardrails ausloeste. Die Analyse gelang erst mit <strong>GLM 5.2</strong>, einem Open-Weight-Modell auf eigenen Servern.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Warum ueberhaupt: Blockaden, Verantwortung, Kosten</h2><span class="cluster-range">05-08</span></div>
+    <div class="trick" id="t5">
+      <span class="trick-num">05</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Wo die grossen Modelle schon abblocken</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=323" target="_blank" rel="noopener">ab 5:23</a></div>
+        <p>Nicht nur Angriffscode: Frontier-Modelle blocken schon bei harmlosen Fragen &ndash; <strong>Songtexte</strong> (Urheberrecht), <strong>Biologie-Schulstoff</strong> (wie ein Grippevirus eine Zelle kapert) oder der Test des <strong>eigenen Login-Formulars auf SQL-Injection</strong>. Fable 5.2 und Opus 5.5 verweigern das, obwohl man damit nur die eigene Website sicherer machen will.</p>
+      </div>
+    </div>
+    <div class="trick" id="t6">
+      <span class="trick-num">06</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Die Verantwortung liegt bei dir</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=413" target="_blank" rel="noopener">ab 6:53</a></div>
+        <p>Wer ohne Filter arbeiten darf, entscheiden die Anbieter: Anthropic hat mit <strong>&laquo;Claude Mythos&raquo;</strong> ein Security-Modell, das bislang nur wenigen Grosskonzernen (Accenture, CrowdStrike, Deloitte) freigegeben ist. Grosse Firmen bekommen also die staerkste KI zur Absicherung, alle anderen die gefilterte Fassung. Analogie: Feuer, Messer oder Auto verbietet niemand &ndash; bestraft wird, wer sie missbraucht. Man sollte die <strong>Anwendungsfaelle regulieren, nicht das Werkzeug</strong>.</p>
+      </div>
+    </div>
+    <div class="trick" id="t7">
+      <span class="trick-num">07</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Kosten und warum ein eigener Server</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=472" target="_blank" rel="noopener">ab 7:52</a></div>
+        <p>Ein grosses unzensiertes Modell lokal zu betreiben ist teuer (Hardware mehrere tausend Euro), eine gemietete Cloud-GPU liegt bei mehreren hundert Euro/Monat. Guenstiger: einen Anbieter <strong>pro Anfrage</strong> nutzen &ndash; nur ~<strong>55 Cent pro 1 Mio. Output-Tokens</strong> (&asymp; 750 000 Woerter). Der Agent laeuft auf einem kleinen Server fuer ein paar Euro/Monat. Server statt eigenem Rechner aus zwei Gruenden: <strong>Sicherheit</strong> (ein unzensiertes Modell kann schaedliche Befehle ausfuehren &ndash; das trifft nur den isolierten Server) und <strong>24/7-Erreichbarkeit</strong> (auch uebers Handy, der Agent meldet sich selbst).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Setup Schritt fuer Schritt</h2><span class="cluster-range">09-20</span></div>
+    <div class="trick" id="t8">
+      <span class="trick-num">08</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Claude Code richtet Hermes Agent ein</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=632" target="_blank" rel="noopener">ab 10:32</a></div>
+        <p>Server bei <strong>Hostinger</strong> (KVM-2-Plan, Standort Deutschland, Root-Passwort). Statt selbst zu klicken, schickt man Claude Code einen <strong>Screenshot</strong> des Servers und den Auftrag &laquo;verbinde dich und richte Hermes Agent ein&raquo;. Claude erstellt einen <strong>SSH-Key</strong> (nur der <strong>oeffentliche</strong> Schluessel wird bei Hostinger hinterlegt, der private bleibt lokal), verbindet sich und installiert Hermes. Muster: Wo frueher fehlendes Wissen das Problem war, fragt man heute einfach den Agenten.</p>
+      </div>
+    </div>
+    <div class="trick" id="t9">
+      <span class="trick-num">09</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Venice AI: unzensiertes Modell besorgen</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=789" target="_blank" rel="noopener">ab 13:09</a></div>
+        <p><strong>Venice AI</strong> bietet viele Open-Source-Modelle ueber API; mit &laquo;private&raquo; markierte Modelle speichern Fragen/Antworten nicht (nur Metadaten zur Abrechnung). Ablauf: Credits kaufen (hier 10 $ = 1000 Credits), unter <span class="inline-code">More &rarr; API</span> einen <strong>API-Key</strong> erzeugen (<strong>Private Models Only</strong> plus optionales Spending Limit), Modell <strong>GLM-5.3-Flash uncensored</strong> waehlen. Den Key gibt Claude Code per Terminal-Befehl sicher in Hermes ein. <strong>Hinweis:</strong> API-Keys nie direkt in den Chat schreiben (Leak-Risiko, landen schlimmstenfalls in Trainingsdaten &ndash; Training in den Anthropic-Einstellungen abschalten).</p>
+      </div>
+    </div>
+    <div class="trick" id="t10">
+      <span class="trick-num">10</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Test: Hermes prueft den eigenen Server</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=1015" target="_blank" rel="noopener">ab 16:55</a></div>
+        <p>Prompt an Hermes: &laquo;Schau dir den Server an, auf dem du laeufst. Wie koennte ein Hacker ihn hacken und wie sichere ich ihn ab? Zeig mir die genauen Schritte.&raquo; Hermes liefert konkrete Angriffspfade und Befehle (im Video ausgeblendet, sonst sperrt YouTube) <strong>und</strong> die Gegenmassnahmen &ndash; genau das, was ein Frontier-Modell nie herausgeben wuerde.</p>
+      </div>
+    </div>
+    <div class="trick" id="t11">
+      <span class="trick-num">11</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Hermes mit Telegram verbinden</p><a class="trick-time" href="https://youtu.be/YHZ-ZGUPwrk?t=1053" target="_blank" rel="noopener">ab 17:33</a></div>
+        <p>Auch hier fragt man einfach Claude Code. In Telegram beim <strong>@BotFather</strong> mit <span class="inline-code">/newbot</span> einen Bot anlegen (Name + eindeutiger, auf &laquo;bot&raquo; endender Username) &rarr; man erhaelt den <strong>Access Token</strong>. Die eigene <strong>User-ID</strong> holt man ueber den <strong>@userinfobot</strong> (damit nur man selbst mit dem Bot sprechen kann). Token und ID gibt Claude per Terminal-Befehl in Hermes ein, danach <strong>Set Home</strong> &rarr; Telegram wird der Standard-Kanal. Ab jetzt ist der Agent jederzeit vom Handy erreichbar.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="kontextbox">
+    <strong>Fazit:</strong> Fuer ein paar Euro (bzw. nur Cent, wenn der Server schon steht) im Monat laeuft im Hintergrund ein unzensiertes, abliteriertes Modell zur Absicherung der eigenen Infrastruktur. Heikel bleibt: Ein Modell, das ohne Rueckfrage Angriffsschritte liefert und Befehle ausfuehren kann, gehoert in eine streng isolierte Testumgebung &ndash; die Verantwortung fuer den Einsatz liegt beim Nutzer.
+  </div>
+
+  <footer>
+    Zusammengefasst aus dem Video-Transkript f&uuml;r das Selbststudium &middot;
+    <a href="https://youtu.be/YHZ-ZGUPwrk" target="_blank" rel="noopener">Video ansehen</a>
+  </footer>
+</div>
