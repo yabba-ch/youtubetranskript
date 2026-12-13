@@ -82,6 +82,7 @@ Neue Detailseiten entstehen aus `_vorlage/seite.html` (via Generator), nicht von
 - Semantisches HTML5, **externes CSS** (`assets/feldbuch.css`, Light/Dark-Theme via CSS Custom Properties), Viewport-Meta
 - `<title>`, `source-card` mit Quellenlink + `source-thumb`, `lede`, Kontextboxen, `toc`, Cluster mit nummerierten `trick`-Blöcken, `footer`
 - Zusatzkomponenten in `feldbuch.css`: `.trick-shot` (Inhaltsbild), `.promptquote`, `.tbl`
+- **Kapitel-Screenshots** (seit 2026-12-13, automatisch, nur wenn sinnvoll): pro `trick` optionales JSON-Feld `shots: [{file, time, caption}]`, **max. 3**. Dateien als ~1024 px JPEG unter `assets/img/<slug>/<n>.jpg`. Der Generator rendert `<figure class="trick-fig">` (Bild in Inhaltsbreite, Klick öffnet gross, Bildunterschrift = Alt-Text, Zeitstempel = `?t=`-Deeplink). Nur Bilder, die das Ergebnis/den Inhalt des Kapitels zeigen – nie reine Sprecheraufnahmen. Auswahl-Vorgehen: Vault-Notiz «Anleitung YouTube Transkription», Schritt 1b.
 - Responsives Layout (≤480px)
 
 ## Fallstricke (gelernt)

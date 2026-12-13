@@ -29,11 +29,17 @@ JSON-Schema (Pflicht: slug, video_id, title, channel, duration_min, date, catego
   },                                                             // KEINE Eigenwerbung/Social-Media/Affiliate
   "clusters": [
     {"title": "Die neue Struktur", "range": "01-05", "tricks": [
-      {"title": "Zwei Bereiche", "time": "1:23", "body": "Fliesstext, Inline-HTML erlaubt."}
+      {"title": "Zwei Bereiche", "time": "1:23", "body": "Fliesstext, Inline-HTML erlaubt.",
+       "shots": [                                               // optional, max. 3 pro Kapitel
+         {"file": "1.jpg", "time": "1:41", "caption": "Die fertige App im Tray"}
+       ]}                                                       // Datei liegt in assets/img/<slug>/
     ]}
   ],
   "kontext_outro": {"strong": "Fazit:", "text": "..."}          // optional
 }
+Kapitel-Screenshots (shots): nur wenn das Bild das Ergebnis/den Inhalt des Kapitels zeigt
+(Demo, Folie, App) - nie reine Sprecheraufnahmen. Bilder ~1024 px breit als JPEG nach
+assets/img/<slug>/ legen; Bildunterschrift = Alt-Text, Zeitstempel = ?t=-Deeplink, Klick oeffnet gross.
 Hinweise: trick.time ist "M:SS"/"H:MM:SS"; "sec" wird daraus berechnet (oder explizit angeben).
 Texte sind rohe HTML-Fragmente - '&' als '&amp;' schreiben, wie in den Bestandsseiten.
 """
@@ -87,6 +93,36 @@ def beschreibung(b):
             f'    <h2>Aus der Videobeschreibung</h2>{summary_html}{links_html}\n  </section>')
 
 
+MAX_SHOTS = 3
+
+
+def shots_html(shots, slug, url):
+    """Kapitel-Screenshots als <figure>: Klick oeffnet das Bild gross, Zeitstempel verlinkt ins Video."""
+    if not shots:
+        return ""
+    if len(shots) > MAX_SHOTS:
+        print(f"WARN: {len(shots)} Screenshots in einem Kapitel, nur die ersten {MAX_SHOTS} werden verwendet.",
+              file=sys.stderr)
+    out = []
+    for sh in shots[:MAX_SHOTS]:
+        src = f"assets/img/{slug}/{sh['file']}"
+        if not os.path.exists(os.path.join(ROOT, src)):
+            print(f"WARN: Bilddatei fehlt: {src}", file=sys.stderr)
+        cap = sh.get("caption", "")
+        alt = re.sub(r"<[^>]+>", "", cap).replace('"', "&quot;")
+        t = ""
+        if sh.get("time"):
+            sec = sh.get("sec", parse_time(sh["time"]))
+            t = f'<a href="{url}?t={sec}" target="_blank" rel="noopener">{sh["time"]}</a> &ndash; '
+        out.append(
+            '        <figure class="trick-fig">\n'
+            f'          <a href="{src}" target="_blank" rel="noopener">'
+            f'<img class="trick-shot" src="{src}" alt="{alt}" loading="lazy"></a>\n'
+            f'          <figcaption>{t}{cap}</figcaption>\n'
+            '        </figure>')
+    return "\n" + "\n".join(out)
+
+
 def render(data):
     tpl = open(TEMPLATE, encoding="utf-8").read()
     url = f"https://youtu.be/{data['video_id']}"
@@ -111,7 +147,7 @@ def render(data):
       <span class="trick-num">{n:02d}</span>
       <div>
         <div class="trick-title-row"><p class="trick-title">{tr["title"]}</p>{time_html}</div>
-        <p>{tr["body"]}</p>
+        <p>{tr["body"]}</p>{shots_html(tr.get("shots"), data["slug"], url)}
       </div>
     </div>''')
         rng = f'<span class="cluster-range">{cl["range"]}</span>' if cl.get("range") else ""

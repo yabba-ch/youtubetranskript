@@ -145,3 +145,9 @@ footer a:hover{text-decoration:underline;}
 .tbl th,.tbl td{text-align:left;padding:5px 10px 5px 0;border-bottom:0.5px solid var(--line);color:var(--ink-soft);}
 .tbl th{font-weight:500;color:var(--ink-faint);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.04em;text-transform:uppercase;}
 .tbl td.c{text-align:center;width:4.5em;}
+
+/* Kapitel-Screenshots (Generator-Feld "shots"): Inhaltsbreite, Klick oeffnet gross */
+.trick-fig{margin:0.8rem 0 0;}
+.trick-fig .trick-shot{max-width:100%;margin-top:0;cursor:zoom-in;}
+.trick-fig figcaption{font-size:13px;color:var(--ink-faint);margin-top:0.35rem;line-height:1.45;}
+.trick-fig figcaption a{color:inherit;}
