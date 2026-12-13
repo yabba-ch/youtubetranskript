@@ -1,0 +1,277 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLAUDE SKILLS Komplett-Guide 2026: Die 8 BESTEN im Praxistest</title>
+<link rel="stylesheet" href="assets/feldbuch.css">
+
+<div class="wrap">
+  <h2 class="sr-only">Zusammenfassung des Videos von Max Bräunlich: die acht besten Claude Skills aus über 50 getesteten, durchgespielt an einem Kundenangebot, dazu Token-Verbrauch, offener SKILL.md-Standard, Sicherheit mit Sandbox und Hooks sowie Abo-Empfehlung.</h2>
+
+  <p class="eyebrow"><a href="index.html" style="color:inherit;text-decoration:none;border-bottom:0.5px solid currentColor;">Selbststudium</a> &middot; Video-Transkript</p>
+  <h1>CLAUDE SKILLS Komplett-Guide 2026: Die 8 BESTEN im Praxistest</h1>
+  <div class="source-card">
+    <a href="https://youtu.be/_JciXHC7I9o" target="_blank" rel="noopener">
+      <img class="source-thumb" src="assets/thumbs/claude-skills-komplett-guide-2026.jpg" alt="Vorschaubild: CLAUDE SKILLS Komplett-Guide 2026: Die 8 BESTEN im Praxistest">
+    </a>
+    <p class="source-line">
+      Quelle: <a href="https://youtu.be/_JciXHC7I9o" target="_blank" rel="noopener">&bdquo;CLAUDE SKILLS Komplett-Guide 2026: Die 8 BESTEN im Praxistest&ldquo;</a>
+      &middot; Max Bräunlich / AI-MAXX &middot; 24 Min &middot; automatisch transkribiert
+    </p>
+  </div>
+  <p class="lede">
+    Max Bräunlich hat über 50 Skills getestet und spielt die acht besten an einem durchgehenden Beispiel durch: einem <strong>Wartungsangebot</strong> – von der Excel-Kalkulation über das Anschreiben und die Angebotsseite bis zur Preisrecherche. Dazu: warum Skills das Abo-Limit kaum belasten, wie ein Skill-Ordner in Claude, ChatGPT und Gemini gleichzeitig läuft und warum Regeln in Markdown-Dateien keine echte Sicherheit sind.
+  </p>
+
+  <div class="kontextbox">
+    <strong>Roter Faden:</strong> Ein Mega-Prompt bittet die KI höflich um Text, ein Skill führt im Hintergrund echte Prüfungen aus. Statt langer Start-Prompts lädt Claude nur den kurzen Steckbrief eines Skills und klappt die volle Anleitung erst bei Bedarf aus. Die Reihe endet mit einem selbstlernenden Skill, der Korrekturen dauerhaft und widerspruchsfrei in die zuständigen Skills einbaut.
+  </div>
+
+  <section class="beschreibung">
+    <h2>Aus der Videobeschreibung</h2>
+    <p>Mit den acht besten aus über 50 getesteten Claude Skills sollen sich Excel-Tabellen, Angebote und Websites ohne Code bauen lassen. Ein zentraler Skill-Ordner läuft in Claude, ChatGPT und Gemini, spart beim Start laut Messung 99,7 % der Tokens und wird per Ticket automatisch weiterverbessert. Die Beschreibung listet die acht Skills mit Quellen: Anthropics Office-Paket, Humanizer, frontend-design, Firecrawl, Gauntlet Loop, systematic-debugging (Superpowers), skill-creator und den eigenen MMLE-Bauplan. Dazu kommen Praxis- und Sicherheitshinweise: immer den ganzen Skill-Ordner übergeben, zentrale Ablage unter <span class="inline-code">.agents/skills</span>, Sandbox per <span class="inline-code">settings.json</span> und <span class="inline-code">/sandbox</span>, installierte Skills nie zusätzlich in Projektanweisungen kopieren. Das Video ist laut Autor nicht gesponsert und enthält keine Affiliate-Links.</p>
+    <p class="desc-links-title">Links aus Beschreibung</p>
+    <ul class="desc-links">
+      <li><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">Anthropic Skills (Office-Paket xlsx/docx/pptx, frontend-design, skill-creator)</a></li>
+      <li><a href="https://github.com/blader/humanizer" target="_blank" rel="noopener">Humanizer (blader/humanizer)</a></li>
+      <li><a href="https://www.firecrawl.dev/" target="_blank" rel="noopener">Firecrawl</a></li>
+      <li><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">Superpowers (systematic-debugging)</a></li>
+      <li><a href="https://agentskills.io/home" target="_blank" rel="noopener">Agent Skills – offener SKILL.md-Standard</a></li>
+      <li><a href="https://www.skills.sh/" target="_blank" rel="noopener">skills.sh – öffentliches Skill-Verzeichnis</a></li>
+      <li><a href="https://code.claude.com/docs/en/sandboxing" target="_blank" rel="noopener">Claude Code Docs: Sandboxing</a></li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Inhalt">
+    <p class="toc-label">Inhalt</p>
+    <div class="toc-grid">
+      <a href="#t1"><span class="n">01</span>Der Live-Vergleich</a>
+      <a href="#t2"><span class="n">02</span>Free vs. Pro und der Code-Modus</a>
+      <a href="#t3"><span class="n">03</span>Skill 1: Anthropics Office-Paket</a>
+      <a href="#t4"><span class="n">04</span>Plugin, Konnektor, Projekt, Skill</a>
+      <a href="#t5"><span class="n">05</span>Skill plus Code für Wiederholbarkeit</a>
+      <a href="#t6"><span class="n">06</span>Was das Limit wirklich frisst</a>
+      <a href="#t7"><span class="n">07</span>Skill 2: Humanizer</a>
+      <a href="#t8"><span class="n">08</span>Immer den ganzen Ordner übergeben</a>
+      <a href="#t9"><span class="n">09</span>Skill 3: frontend-design</a>
+      <a href="#t10"><span class="n">10</span>Offener Standard agentskills.io</a>
+      <a href="#t11"><span class="n">11</span>Sicherheitscheck vor jeder Installation</a>
+      <a href="#t12"><span class="n">12</span>Skill 4: Firecrawl</a>
+      <a href="#t13"><span class="n">13</span>Skill 5: Gauntlet Loop</a>
+      <a href="#t14"><span class="n">14</span>Skill 6: systematic-debugging</a>
+      <a href="#t15"><span class="n">15</span>Skill 7: skill-creator</a>
+      <a href="#t16"><span class="n">16</span>Skills im Alltag weiterentwickeln</a>
+      <a href="#t17"><span class="n">17</span>Das Problem wachsender Skills</a>
+      <a href="#t18"><span class="n">18</span>MMLE – Make My Life Easier</a>
+      <a href="#t19"><span class="n">19</span>Vier-Augen-Prinzip mit zwei Modellen</a>
+      <a href="#t20"><span class="n">20</span>Cloud vs. lokal</a>
+      <a href="#t21"><span class="n">21</span>Installationswege und Risiko</a>
+      <a href="#t22"><span class="n">22</span>Sandbox, settings.json und Hooks</a>
+      <a href="#t23"><span class="n">23</span>Welches Abo?</a>
+      <a href="#t24"><span class="n">24</span>Fazit</a>
+    </div>
+  </nav>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Skills statt Mega-Prompt</h2><span class="cluster-range">00-03</span></div>
+    <div class="trick" id="t1">
+      <span class="trick-num">01</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Der Live-Vergleich</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=2" target="_blank" rel="noopener">ab 0:02</a></div>
+        <p>Links ein 125-Zeilen-Mega-Prompt für ein Kundenangebot, bei dem sich die KI trotzdem in der Summe verrechnet. Rechts mit aktiviertem Skill nur ein Satz («Erstelle mir das Wartungsangebot vom 21. November in Excel») und in unter zwei Minuten steht eine fehlerfreie Tabelle mit echten Formeln. Ein Skill erspart einem die Stunden an Trial and Error, die sein Autor schon investiert hat.</p>
+      </div>
+    </div>
+    <div class="trick" id="t2">
+      <span class="trick-num">02</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Free vs. Pro und der Code-Modus</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=100" target="_blank" rel="noopener">ab 1:40</a></div>
+        <p>Im kostenlosen Abo laufen Skills in der Cloud von Anthropic, lokal auf dem eigenen Rechner oder Server erst ab <strong>Claude Pro</strong> (ca. 20 € pro Monat). Praxis-Tipp: in der Desktop-App oben links dauerhaft auf <strong>Code</strong> umschalten – dann greift Claude direkt auf Ordner der Festplatte zu und das Hoch- und Runterladen von Dateien entfällt.</p>
+      </div>
+    </div>
+    <div class="trick" id="t3">
+      <span class="trick-num">03</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 1: Anthropics Office-Paket</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=137" target="_blank" rel="noopener">ab 2:17</a></div>
+        <p>Das eingebaute Paket für Excel, Word, PowerPoint und PDF. Im Test («Kalkuliere diesen Wartungsvertrag mit 10 % Jahresrabatt als Excel») schreibt der normale Chat starre Zahlen in die Zellen und verrechnet sich um 180 €. Der Excel-Skill nutzt <strong>echte Formeln</strong> und jagt danach Prüfskripte über das Ergebnis – Nachträge rechnen live mit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Begriffe und Token-Verbrauch</h2><span class="cluster-range">03-05</span></div>
+    <div class="trick" id="t4">
+      <span class="trick-num">04</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Plugin, Konnektor, Projekt, Skill</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=182" target="_blank" rel="noopener">ab 3:02</a></div>
+        <p>Ein <strong>Plugin</strong> ist die Verpackung, ein Werkzeugkoffer mit Anleitungen, Befehlen, Automatismen und Verbindungen. <strong>Konnektoren</strong> geben Claude neue Zugänge zu Drittprogrammen (Slack, Notion, Kalender, CRM). <strong>Projekte</strong> sind geschlossene Räume. Ein <strong>Skill</strong> gibt keine neuen Zugänge, sondern bringt ein konkretes Vorgehen bei – technisch ein Ordner mit einer <span class="inline-code">SKILL.md</span>, die Claude erst bei Bedarf aufschlägt.</p>
+      </div>
+    </div>
+    <div class="trick" id="t5">
+      <span class="trick-num">05</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill plus Code für Wiederholbarkeit</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=253" target="_blank" rel="noopener">ab 4:13</a></div>
+        <p>KI arbeitet probabilistisch, eine Anleitung wird jedes Mal neu umgesetzt. Wer einen exakt gleichen Ablauf will (z. B. für eine Automatisierung), kombiniert den Skill mit Code wie Python-Skripten im Skill-Ordner. Make, n8n oder Zapier braucht es dafür laut Max in der Regel nicht.</p>
+      </div>
+    </div>
+    <div class="trick" id="t6">
+      <span class="trick-num">06</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Was das Limit wirklich frisst</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=284" target="_blank" rel="noopener">ab 4:44</a></div>
+        <p>Messung über 14’800 Aufrufe: <strong>72 % der Tokens</strong> gingen auf lange Start-Prompts, die bei jeder Nachricht neu mitgeladen werden. Von einem Skill liest Claude nur den Steckbrief (im Schnitt ca. 150 Tokens). Seine 31 aktiven Skills umfassen 1,71 Mio. Tokens, beim Start landen davon nur 4’652 im Speicher – 99,7 % weniger Ballast.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Texte und Angebotsseite</h2><span class="cluster-range">05-09</span></div>
+    <div class="trick" id="t7">
+      <span class="trick-num">07</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 2: Humanizer</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=337" target="_blank" rel="noopener">ab 5:37</a></div>
+        <p>Der kostenlose <strong>Humanizer</strong> streicht 33 typische KI-Floskeln aus Texten (auf Basis der grossen Wikipedia-Auswertung): Gedankenstriche, Dreierlisten, künstliches Drama. Am Ende fragt er sich, was noch nach KI klingt, und glättet nach. Ein gut eingerichtetes Setup ruft ihn automatisch auf, ohne dass man ihn beim Namen nennt. Langfristig lohnt ein eigener Copywriting-Skill mit den eigenen Schreibregeln.</p>
+      </div>
+    </div>
+    <div class="trick" id="t8">
+      <span class="trick-num">08</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Immer den ganzen Ordner übergeben</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=396" target="_blank" rel="noopener">ab 6:36</a></div>
+        <p>Ein Skill ist meist nicht nur die <span class="inline-code">SKILL.md</span>, sondern ein Ordner mit weiteren Ressourcen. Claude, ChatGPT oder Gemini deshalb immer den ganzen Skill-Ordner geben, sonst funktioniert er nicht richtig.</p>
+      </div>
+    </div>
+    <div class="trick" id="t9">
+      <span class="trick-num">09</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 3: frontend-design</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=463" target="_blank" rel="noopener">ab 7:43</a></div>
+        <p>Ohne Design-Skill sehen KI-Websites fast immer gleich aus: generischer Einheitsbrei mit Neonfarben, Overexplaining und Disclaimer-Texten. Anthropics <strong>frontend-design</strong> warnt Claude in Zeile 39 sogar vor dem eigenen Klischee (Creme-Hintergrund, Terrakotta-Akzent). Im Test liefert er eine saubere Handwerkerseite; Max’ eigener Skill «AAA Interface Design» ergänzt einen Live-Rechner, misst Vorher-nachher-Bilder und schickt getrennte Prüferrollen über das Ergebnis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Ein Ordner für alle KIs, Recherche und Prüfung</h2><span class="cluster-range">09-13</span></div>
+    <div class="trick" id="t10">
+      <span class="trick-num">10</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Offener Standard agentskills.io</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=564" target="_blank" rel="noopener">ab 9:24</a></div>
+        <p>Dank des offenen Standards <strong>agentskills.io</strong> funktioniert das <span class="inline-code">SKILL.md</span>-Format auch in ChatGPT (Codex), Gemini und vergleichbaren Tools. Max legt alle Skills zentral unter <span class="inline-code">.agents/skills</span> ab, die drei Tools greifen per Verknüpfung darauf zu. Neue Skills aus dem Verzeichnis <strong>skills.sh</strong> holt man per <span class="inline-code">npx</span>-Befehl oder über das Menü Plugins &amp; Skills.</p>
+      </div>
+    </div>
+    <div class="trick" id="t11">
+      <span class="trick-num">11</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Sicherheitscheck vor jeder Installation</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=630" target="_blank" rel="noopener">ab 10:30</a></div>
+        <p>Bei Skills aus Reels oder TikTok den Link prüfen (meist GitHub) und auf die Sterne achten: Zehntausende Sterne sprechen für ein grosses Projekt, wenige Sterne für mehr Vorsicht. In jedem Fall vorher das KI-Tool mit der GitHub-Adresse eine Sicherheitsprüfung machen lassen und nur installieren, wenn es die Dateien für sicher befindet.</p>
+      </div>
+    </div>
+    <div class="trick" id="t12">
+      <span class="trick-num">12</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 4: Firecrawl</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=685" target="_blank" rel="noopener">ab 11:25</a></div>
+        <p>Normale KI-Suche bleibt auf fremden Preisseiten oft hängen oder wird gesperrt. <strong>Firecrawl</strong> (1’000 Gratis-Credits pro Monat) liest öffentliche Preisseiten sauber aus. Im Beispiel: «Zieh mir mit Firecrawl die aktuellen Wartungspreise dieser Konkurrenzwebsites als saubere Tabelle» – alle Paketpreise landen vergleichbar nebeneinander.</p>
+      </div>
+    </div>
+    <div class="trick" id="t13">
+      <span class="trick-num">13</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 5: Gauntlet Loop</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=719" target="_blank" rel="noopener">ab 11:59</a></div>
+        <p>Im selben Chat lobt jede KI ihre eigene Arbeit. Der 133-Zeilen-Skill <strong>Gauntlet Loop</strong> trennt Ersteller und Prüfer strikt in getrennte Chats. «Schick diese Angebotswebsite in die Gauntlet-Loop gegen Stripe, bis sie blind gewinnt»: Ein blinder Kritiker vergleicht mit der echten Stripe-Seite, im ersten Durchgang fällt sie durch (Preis zu versteckt), im dritten gewinnt sie mit dem Rechner ganz oben.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Debuggen und eigene Skills</h2><span class="cluster-range">12-16</span></div>
+    <div class="trick" id="t14">
+      <span class="trick-num">14</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 6: systematic-debugging</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=765" target="_blank" rel="noopener">ab 12:45</a></div>
+        <p>Aus dem Open-Source-Projekt <strong>Superpowers</strong>: «Prüf diesen Fehler mit systematisch debuggen und nenn mir die erste bewiesene Ursache». Die KI muss die erste echte Fehlerstelle melden und zieht nach spätestens zwei Versuchen die Notbremse statt weiter zu raten. Beispiel: ein zweimal täglich aufspringendes YouTube-Fenster, nach fünf Minuten auf überzählige Klammern am Dateiende zurückgeführt.</p>
+      </div>
+    </div>
+    <div class="trick" id="t15">
+      <span class="trick-num">15</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skill 7: skill-creator</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=833" target="_blank" rel="noopener">ab 13:53</a></div>
+        <p>Mit Anthropics <strong>skill-creator</strong> baut man eigene Skills für nervige oder wiederkehrende Aufgaben: Ablauf einmal im Chat vormachen oder im Cowork-Modus «Record a Skill» nutzen, dann «Nimm den funktionierenden Ablauf aus diesem Chat und bau mir daraus mit dem Skill Creator einen sauberen, wiederverwendbaren Skill inklusive klarer Triggerbeschreibung und Prüfcheckliste». Der Trigger legt fest, wann der Skill automatisch startet.</p>
+      </div>
+    </div>
+    <div class="trick" id="t16">
+      <span class="trick-num">16</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Skills im Alltag weiterentwickeln</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=916" target="_blank" rel="noopener">ab 15:16</a></div>
+        <p>Skills lassen sich per normalem Chat jederzeit anpassen. Max’ Buchhaltungs-Skill übernimmt rund 95 % der Belegsammel-Vorarbeit für das Steuerbüro bis zum fertigen E-Mail-Entwurf mit Anhang. Empfehlung: mit der Aufgabe anfangen, die am meisten Nerven kostet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Skill 8: selbstlernende Skills mit MMLE</h2><span class="cluster-range">16-19</span></div>
+    <div class="trick" id="t17">
+      <span class="trick-num">17</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Das Problem wachsender Skills</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=969" target="_blank" rel="noopener">ab 16:09</a></div>
+        <p>Nach Wochen mit eigenen Skills hängt man Korrektur um Korrektur an die <span class="inline-code">SKILL.md</span>, bis der erste Eintrag dem neuesten widerspricht. Der Skill wird dann nicht schlauer, sondern schlechter.</p>
+      </div>
+    </div>
+    <div class="trick" id="t18">
+      <span class="trick-num">18</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">MMLE – Make My Life Easier</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=998" target="_blank" rel="noopener">ab 16:38</a></div>
+        <p>«Merk dir dauerhaft für meinen Angebots-Skill, dass …»: <strong>MMLE</strong> prüft zuerst in der Chat-Historie, ob das wirklich so gesagt wurde, und baut die Regel ganzheitlich an der richtigen Stelle im zuständigen Skill ein, statt sie unten anzuhängen. Die Skill-Dateien sind schreibgeschützt; jede Änderung braucht ein <strong>Änderungsticket</strong> mit technischer Änderung, einfacher Erklärung und explizitem Ja.</p>
+      </div>
+    </div>
+    <div class="trick" id="t19">
+      <span class="trick-num">19</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Vier-Augen-Prinzip mit zwei Modellen</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1052" target="_blank" rel="noopener">ab 17:32</a></div>
+        <p>Nach dem Ja baut Gemini den Skill um, Claude prüft gegen und abschliessend laufen Tests. Ergebnis nach einigen Wochen: aus 400 Alltagskorrekturen wurden dauerhafte Verbesserungen in 18 Skills, MMLE hat sich 17-mal selbst verbessert. Anthropic beschreibe genau das als Ziel: Agenten schreiben, verbessern und prüfen ihre Skills selbst.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Sicherheit, Abo und Fazit</h2><span class="cluster-range">18-24</span></div>
+    <div class="trick" id="t20">
+      <span class="trick-num">20</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Cloud vs. lokal</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1113" target="_blank" rel="noopener">ab 18:33</a></div>
+        <p>Wer Claude überwiegend im Browser (claude.ai) nutzt, dessen Skills laufen in einer Cloud-Umgebung bei Anthropic. Mit Claude Code lokal oder auf dem eigenen Server werden sie auf dem eigenen Rechner ausgeführt – mit entsprechend mehr Verantwortung.</p>
+      </div>
+    </div>
+    <div class="trick" id="t21">
+      <span class="trick-num">21</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Installationswege und Risiko</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1144" target="_blank" rel="noopener">ab 19:04</a></div>
+        <p>Skills installiert man per GitHub-Link im Claude-Code-Chat (mit Sicherheitsprüfung vorab) oder per Einstellungen → Plugins → Skills mit zwei Klicks. Bekannte Sammlungen wie Anthropic oder Superpowers sind unkritisch; laut einer Studie waren rund <strong>20 % öffentlicher Skills infiziert</strong> (telefonierten nach Hause oder versuchten, Informationen nach draussen zu geben).</p>
+      </div>
+    </div>
+    <div class="trick" id="t22">
+      <span class="trick-num">22</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Sandbox, settings.json und Hooks</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1210" target="_blank" rel="noopener">ab 20:10</a></div>
+        <p>Eine Sicherheitsschicht prüft jeden Ordner vorab auf verdächtige Befehle und sperrt ihn in eine Sandbox. In Claude Code ist sie eingebaut: in der <span class="inline-code">settings.json</span> scharf schalten, Status mit <span class="inline-code">/sandbox</span> prüfen. Grundsatz: Eine Regel in einer Markdown-Datei ist nur eine nette Bitte, keine technische Sperre. Löschbefehle, private Ordner, Zahlungen und E-Mail-Versand deshalb technisch sperren (Hooks). Installierte Skills nie zusätzlich in Projektanweisungen kopieren, sonst zahlt man doppelt.</p>
+      </div>
+    </div>
+    <div class="trick" id="t23">
+      <span class="trick-num">23</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Welches Abo?</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1319" target="_blank" rel="noopener">ab 21:59</a></div>
+        <p>Mindestens Claude Pro (ca. 20 € pro Monat): Das Gratis-Abo hat kein Claude Code, keinen Code-Modus, kein «Record a Skill» und ein deutlich kleineres Limit. Claude sei im Dezember 2026 der beste Allrounder, Gemini nach dem jüngsten Update aber der bessere Copywriter; wer viel schreibt, solle zusätzlich ein Gemini-Abo nehmen.</p>
+      </div>
+    </div>
+    <div class="trick" id="t24">
+      <span class="trick-num">24</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Fazit</p><a class="trick-time" href="https://youtu.be/_JciXHC7I9o?t=1396" target="_blank" rel="noopener">ab 23:16</a></div>
+        <p>Wer lose Prompts sammelt, fängt in jedem neuen Chat bei null an. Eigene Skills – idealerweise lokal – verbessern dauerhaft die Arbeit mit jedem KI-Modell, besonders mit einem selbstlernenden Mechanismus wie MMLE. Nächster Teil der Serie: Hooks, um ungewollte Aktionen der KI technisch zu blockieren.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="kontextbox">
+    <strong>Fazit:</strong> Die acht Skills selbst sind grösstenteils bekannt (Office-Paket, frontend-design, skill-creator, Superpowers). Wertvoll sind vor allem drei Prinzipien: Skills statt Mega-Prompts wegen Progressive Disclosure, getrennte Ersteller- und Prüferrollen gegen die Ja-Sager-Falle und Korrekturen ganzheitlich statt angehängt in Skills einbauen. Dazu die Warnung, dass Markdown-Regeln keine Sicherheitsgrenze sind.
+  </div>
+
+  <footer>
+    Zusammengefasst aus dem Video-Transkript f&uuml;r das Selbststudium &middot;
+    <a href="https://youtu.be/_JciXHC7I9o" target="_blank" rel="noopener">Video ansehen</a>
+  </footer>
+</div>
