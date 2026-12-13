@@ -19,7 +19,9 @@
 
 
   <div class="tools">
-    <input class="search" id="q" type="search" placeholder="Suchen in Titel, Kanal, Kategorie &hellip;" aria-label="Textsuche">
+    <input class="search" id="q" type="search" placeholder="Suchen in Titel, Name, Kanal, Kategorie &hellip;" aria-label="Textsuche">
+    <select class="filter" id="f-name" aria-label="Nach Name filtern"><option value="">Alle Namen</option></select>
+    <select class="filter" id="f-kanal" aria-label="Nach YouTube-Kanal filtern"><option value="">Alle Kanäle</option></select>
     <button class="toggle" id="latest" type="button" aria-pressed="false">Nur die letzten 3</button>
   </div>
   <p class="noresult" id="noresult">Keine Treffer.</p>
@@ -406,20 +408,29 @@
   document.getElementById('stat-videos').textContent=cards.length;
   document.getElementById('stat-cats').textContent=cats.length;
   document.getElementById('stat-min').textContent=min;
+  // Name/Kanal aus der Meta-Zeile «Name | Kanal» lesen; Auswahllisten wachsen automatisch mit neuen Karten
+  function src(c){var sp=c.querySelector('.entry-meta span');var t=sp?sp.textContent.trim():'';var i=t.indexOf('|');
+    return i<0?{name:t,kanal:''}:{name:t.slice(0,i).trim(),kanal:t.slice(i+1).trim()};}
+  var fn=document.getElementById('f-name'),fk=document.getElementById('f-kanal');
+  function fill(sel,key){var cnt={};cards.forEach(function(c){var v=src(c)[key];if(v)cnt[v]=(cnt[v]||0)+1;});
+    Object.keys(cnt).sort(function(a,b){return a.localeCompare(b,'de');}).forEach(function(v){
+      var o=document.createElement('option');o.value=v;o.textContent=v+' ('+cnt[v]+')';sel.appendChild(o);});}
+  fill(fn,'name');fill(fk,'kanal');
   var newest=cards.slice().sort(function(a,b){return d(b)<d(a)?-1:d(b)>d(a)?1:0;}).slice(0,3);
   function apply(){
-    var term=q.value.trim().toLowerCase(),only=btn.getAttribute('aria-pressed')==='true',total=0;
+    var term=q.value.trim().toLowerCase(),only=btn.getAttribute('aria-pressed')==='true',total=0,vn=fn.value,vk=fk.value;
     cats.forEach(function(s){
       var name=s.querySelector('h2').textContent.toLowerCase(),vis=0;
       [].forEach.call(s.querySelectorAll('.entry-card'),function(c){
-        var ok=(!only||newest.indexOf(c)>-1)&&(!term||(c.textContent+' '+name).toLowerCase().indexOf(term)>-1);
+        var sc=src(c);
+        var ok=(!only||newest.indexOf(c)>-1)&&(!vn||sc.name===vn)&&(!vk||sc.kanal===vk)&&(!term||(c.textContent+' '+name).toLowerCase().indexOf(term)>-1);
         c.hidden=!ok;if(ok)vis++;});
       s.hidden=!vis;total+=vis;
       var n=s.querySelector('.category-count');if(n)n.textContent=vis+(vis===1?' Eintrag':' Einträge');});
-    if(more)more.hidden=!!(term||only);
+    if(more)more.hidden=!!(term||only||vn||vk);
     none.style.display=total?'none':'block';
   }
-  q.addEventListener('input',apply);
+  q.addEventListener('input',apply);fn.addEventListener('change',apply);fk.addEventListener('change',apply);
   btn.addEventListener('click',function(){btn.setAttribute('aria-pressed',btn.getAttribute('aria-pressed')==='true'?'false':'true');apply();});
   apply();
 })();
