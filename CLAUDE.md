@@ -42,7 +42,7 @@ Ablauf:
 Hinweise:
 - **Kategorie muss existieren:** Fehlt die Zielkategorie in `index.html`, bricht der Generator ab → Kategorie-Sektion einmalig von Hand anlegen, dann erneut laufen lassen.
 - Zähler, Minuten, Sortierung (neueste zuerst), Suche und «Nur die letzten 3» berechnet das Seiten-Skript in `index.html` selbst.
-- **Filter Name / Kanal** (seit 2026-12-13): Das Skript liest die Meta-Zeile `Name | Kanal` (Generator-Feld `channel`) und füllt daraus die Auswahllisten «Alle Namen» / «Alle Kanäle» samt Anzahl – automatisch, neue Namen/Kanäle erscheinen ohne Handarbeit. Darum `channel` immer im Format `Name | Kanalzusatz` bzw. nur `Name` schreiben und denselben Namen gleich schreiben (z. B. immer `Julian Ivanov`).
+- **Filter Name** (seit 2026-12-13): Das Skript liest den Teil vor `|` der Meta-Zeile (Generator-Feld `channel`) und füllt daraus die Auswahlliste «Alle Namen» samt Anzahl – automatisch, neue Namen erscheinen ohne Handarbeit. Einen Kanal-Filter gibt es bewusst nicht (der Teil nach `|` ist meist nur ein Slogan). Darum `channel` immer im Format `Name | Kanalzusatz` bzw. nur `Name` schreiben und denselben Namen gleich schreiben (z. B. immer `Julian Ivanov`).
 - **Altseiten mit Inline-CSS:** Ein paar ältere Seiten mit eigenen Layout-Systemen behalten ihren Inline-`<style>` (siehe Migration). Für neue Transkripte immer den Generator nutzen.
 
 **Git-Commit-Format** (Autor: **Pascal Junker** via `--author="Pascal Junker <pascal.junker@gmail.com>"`, Co-Author = aktuelles Claude-Modell):
