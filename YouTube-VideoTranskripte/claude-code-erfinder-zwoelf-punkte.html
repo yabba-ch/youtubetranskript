@@ -1,0 +1,214 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code richtig nutzen: So macht es der Erfinder selbst</title>
+<link rel="stylesheet" href="assets/feldbuch.css">
+
+<div class="wrap">
+  <h2 class="sr-only">Die zwölf Punkte von Boris Cherny zur heutigen Arbeit mit Claude Code, elf davon live an einer fehlerhaften Bestellseite vorgeführt und eingeordnet.</h2>
+
+  <p class="eyebrow"><a href="index.html" style="color:inherit;text-decoration:none;border-bottom:0.5px solid currentColor;">Selbststudium</a> &middot; Video-Transkript</p>
+  <h1>Claude Code richtig nutzen: So macht es der Erfinder selbst</h1>
+  <div class="source-card">
+    <a href="https://youtu.be/szLRVvrp6eU" target="_blank" rel="noopener">
+      <img class="source-thumb" src="assets/thumbs/claude-code-erfinder-zwoelf-punkte.jpg" alt="Vorschaubild: Claude Code richtig nutzen: So macht es der Erfinder selbst">
+    </a>
+    <p class="source-line">
+      Quelle: <a href="https://youtu.be/szLRVvrp6eU" target="_blank" rel="noopener">&bdquo;Claude Code richtig nutzen: So macht es der Erfinder selbst&ldquo;</a>
+      &middot; Chris Marvin Atsu &middot; 37 Min &middot; automatisch transkribiert
+    </p>
+  </div>
+  <p class="lede">
+    Boris Cherny, Erfinder von Claude Code, beschreibt in zwölf Punkten, wie er heute arbeitet. Chris geht sie an einer erfundenen Getränkefirma durch. Kernaussage: <strong>Ziel vorgeben, Kontext mitgeben, Claude selbst prüfen lassen</strong>, Entscheidungen behalten.
+  </p>
+
+  <div class="kontextbox">
+    <strong>Roter Faden:</strong> Eine Bestellseite voller Fehler (31. Februar, «1.000» wird zu einer Kiste, Suche meldet Erfolg ohne Treffer) dient als Testfall für fast alle Punkte. Zu jedem Punkt sagt Chris, wo er es anders macht als Boris.
+  </div>
+
+  <section class="beschreibung">
+    <h2>Aus der Videobeschreibung</h2>
+    <p>Die Beschreibung fasst das Video zusammen: zwölf Punkte von Boris Cherny, elf davon an einer Bestellseite gezeigt. Sie verlinkt den Original-Beitrag auf X, die Warteliste und Doku zu Projects sowie die Doku zu den Erlaubnis-Stufen. Stand ist der 25. Dezember 2026, Projects ist noch nicht für alle freigeschaltet. Die Firma ist erfunden, die gezeigten Läufe sind echt.</p>
+    <p class="desc-links-title">Links aus Beschreibung</p>
+    <ul class="desc-links">
+      <li><a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener">Beitrag von Boris Cherny auf X</a></li>
+      <li><a href="https://claude.com/form/projects" target="_blank" rel="noopener">Warteliste für Projects</a></li>
+      <li><a href="https://code.claude.com/docs/en/claude-projects" target="_blank" rel="noopener">Doku: Claude Projects</a></li>
+      <li><a href="https://code.claude.com/docs/en/permission-modes" target="_blank" rel="noopener">Doku: Permission Modes (Auto Mode)</a></li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Inhalt">
+    <p class="toc-label">Inhalt</p>
+    <div class="toc-grid">
+      <a href="#t1"><span class="n">01</span>Ausgangslage: die Bestellseite</a>
+      <a href="#t2"><span class="n">02</span>1 · Projects: ein Claude führt die anderen</a>
+      <a href="#t3"><span class="n">03</span>Ohne Projects: Sub-Agenten</a>
+      <a href="#t4"><span class="n">04</span>2 · Alles in der Cloud</a>
+      <a href="#t5"><span class="n">05</span>3 · Auto Mode statt Ja-Klicken</a>
+      <a href="#t6"><span class="n">06</span>4 · Claude prüft seine Arbeit selbst</a>
+      <a href="#t7"><span class="n">07</span>5 · Routinen: Aufträge mit Zeitplan</a>
+      <a href="#t8"><span class="n">08</span>6 · Ziel statt Schritte</a>
+      <a href="#t9"><span class="n">09</span>7 · Claude an deine Werkzeuge anschliessen</a>
+      <a href="#t10"><span class="n">10</span>8 · Schreib deine Grundsätze auf</a>
+      <a href="#t11"><span class="n">11</span>9 · Lass prüfen, bevor es live geht</a>
+      <a href="#t12"><span class="n">12</span>10 · Gib Claude eine Zahl</a>
+      <a href="#t13"><span class="n">13</span>11 · Lass dir alles erklären</a>
+      <a href="#t14"><span class="n">14</span>12 · Trau Claude grössere Aufgaben zu</a>
+    </div>
+  </nav>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Arbeitsumgebung</h2><span class="cluster-range">1-3</span></div>
+    <div class="trick" id="t1">
+      <span class="trick-num">01</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Ausgangslage: die Bestellseite</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=0" target="_blank" rel="noopener">ab 0:00</a></div>
+        <p>Boris arbeitet heute ganz anders als vor einem Jahr. Testfall ist die Bestellseite der erfundenen Firma Quellhof Getränke, die eine Bestellung für den 31. Februar annimmt.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/1.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/1.jpg" alt="Bestellseite nimmt den 31. Februar an" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=142" target="_blank" rel="noopener">2:22</a> &ndash; Bestellseite nimmt den 31. Februar an</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t2">
+      <span class="trick-num">02</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">1 · Projects: ein Claude führt die anderen</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=153" target="_blank" rel="noopener">ab 2:33</a></div>
+        <p>95% seiner Arbeit macht Boris in Projects: ein Koordinator verteilt die Arbeit an andere Claudes und meldet sich nur, wenn er dich braucht. Wenige Projects, dafür grosse Aufträge (eines je Produkt). Noch nicht für alle freigeschaltet, Warteliste.</p>
+      </div>
+    </div>
+    <div class="trick" id="t3">
+      <span class="trick-num">03</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">Ohne Projects: Sub-Agenten</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=313" target="_blank" rel="noopener">ab 5:13</a></div>
+        <p>Ein Auftrag in claude.ai/code mit «teile auf drei Helfer auf, prüfe am Ende Preise und Lieferzeiten». Claude legt selbst ein Faktenblatt an, drei <strong>Sub-Agenten</strong> arbeiten parallel, nach 5 Minuten fertig. Ein Gespräch je Vorhaben. Achtung: parallele Claudes verbrauchen das Kontingent schneller.</p>
+      </div>
+    </div>
+    <div class="trick" id="t4">
+      <span class="trick-num">04</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">2 · Alles in der Cloud</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=481" target="_blank" rel="noopener">ab 8:01</a></div>
+        <p>Cloud-Sessions laufen weiter, auch wenn der Laptop zu ist, und lassen sich vom Handy verfolgen. Chris' Regel: liegt alles im Internet (GitHub, Connectors), Cloud; liegt es auf der Festplatte, lokal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Selbstständig und geprüft</h2><span class="cluster-range">3-5</span></div>
+    <div class="trick" id="t5">
+      <span class="trick-num">05</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">3 · Auto Mode statt Ja-Klicken</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=638" target="_blank" rel="noopener">ab 10:38</a></div>
+        <p>Ein zweites Claude prüft jeden Schritt, harmlose gehen durch, riskante werden angehalten. Ohne Aufpreis in allen Tarifen (Terminal: Shift+Tab). Demo: alle Fehler behoben, ohne eine einzige Rückfrage. Eigene Grenze bei Geld, Löschen und Nachrichten nach aussen. Mustersatz: <span class="inline-code">Arbeite selbstständig, bis du fertig bist. Frag mich nur, wenn du etwas löschen, Geld ausgeben oder an andere schicken willst.</span></p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/2.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/2.jpg" alt="Nach dem Auto-Mode-Lauf wird das ungültige Datum abgelehnt" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=723" target="_blank" rel="noopener">12:03</a> &ndash; Nach dem Auto-Mode-Lauf wird das ungültige Datum abgelehnt</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t6">
+      <span class="trick-num">06</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">4 · Claude prüft seine Arbeit selbst</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=782" target="_blank" rel="noopener">ab 13:02</a></div>
+        <p>Der eine Tipp, der seit einem Jahr gilt: <strong>Ende-zu-Ende-Test</strong>. «Benutze die Seite wie ein Kunde, probiere falsche Eingaben» findet in zwei Minuten vier Fehler, darunter «Suche erfolgreich» ohne Treffer. Als Skill «Verify» festhalten. Gilt auch für Texte: Zahlen nachrechnen, Fakten in der Quelle prüfen.</p>
+      </div>
+    </div>
+    <div class="trick" id="t7">
+      <span class="trick-num">07</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">5 · Routinen: Aufträge mit Zeitplan</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=956" target="_blank" rel="noopener">ab 15:56</a></div>
+        <p>Code → Scheduled → New Task, mit Run now sofort testen. Boris räumt wöchentlich auf. Chris' eigene Wartungs-Routine scheiterte zweimal am Zeitlimit. Rat: mit einer Routine anfangen, vier Wochen jedes Ergebnis lesen, Zugriffe beschränken, jeder Lauf kostet Kontingent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Gute Aufträge und Kontext</h2><span class="cluster-range">6-8</span></div>
+    <div class="trick" id="t8">
+      <span class="trick-num">08</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">6 · Ziel statt Schritte</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1103" target="_blank" rel="noopener">ab 18:23</a></div>
+        <p>Schrittliste vs. Ziel im Test: beide finden drei von vier Fehlern, nur die Ziel-Variante behebt sie. Ein Ziel hilft aber nur für das, was genannt ist. Vier Teile: <strong>Ziel, Grund, Grenze, Prüfpunkt</strong>. Ausnahme: vorgeschriebene Reihenfolgen (Buchung, Gesetz) ausschreiben.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/3.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/3.jpg" alt="Fehlerliste mit Datei, Problem und Gewicht" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=1170" target="_blank" rel="noopener">19:30</a> &ndash; Fehlerliste mit Datei, Problem und Gewicht</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t9">
+      <span class="trick-num">09</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">7 · Claude an deine Werkzeuge anschliessen</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1276" target="_blank" rel="noopener">ab 21:16</a></div>
+        <p>Fehlentscheide sind meist fehlender Kontext. Statt «nochmal» fragen: welches Wissen oder welcher Zugang hat gefehlt? Mit Zugriff auf die Kunden-Mails findet Claude drei Rückfragen statt «alles vollständig». Connectors (MCP) über das Plus, mit einem Programm beginnen, Datenschutz vorher klären.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/4.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/4.jpg" alt="Mit Mail-Zugriff: drei Kunden müssen vor der Lieferung angefragt werden" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=1345" target="_blank" rel="noopener">22:25</a> &ndash; Mit Mail-Zugriff: drei Kunden müssen vor der Lieferung angefragt werden</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t10">
+      <span class="trick-num">10</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">8 · Schreib deine Grundsätze auf</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1429" target="_blank" rel="noopener">ab 23:49</a></div>
+        <p>Drei kurze Dateien: Produkt, Gestaltung, Sicherheit (Threat-Modell, sonst sichert Claude auch die Speisekarte wie eine Bank ab). Test mit 12 Mails: mit Dateien fünf statt drei Bestellungen fertig plus Rückfrage-Knopf, aber auch ein neuer Fehler. Einstieg: Claude zehn Fragen stellen lassen, CLAUDE.md verweist auf die Dateien, keine Passwörter. Text-Dateien machen unabhängig vom Anbieter.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/5.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/5.jpg" alt="Rückfragen mit Knopf «Rückfrage als Mail öffnen»" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=1500" target="_blank" rel="noopener">25:00</a> &ndash; Rückfragen mit Knopf «Rückfrage als Mail öffnen»</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster">
+    <div class="cluster-head"><h2>Prüfen, messen, gross denken</h2><span class="cluster-range">9-12</span></div>
+    <div class="trick" id="t11">
+      <span class="trick-num">11</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">9 · Lass prüfen, bevor es live geht</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1618" target="_blank" rel="noopener">ab 26:58</a></div>
+        <p><span class="inline-code">/code-review</span> mit Stufe (low, medium …), bei Boris in der CI. Versteckter Rabattfehler bei genau zehn Kisten in unter einer Minute gefunden, dazu ein zweiter. Regel: wer gebaut hat, prüft nicht allein, also frisches Gespräch. Auf GitHub automatisch nur in Firmentarifen.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/6.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/6.jpg" alt="Code Review findet den Rabattfehler bei genau zehn Kisten" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=1700" target="_blank" rel="noopener">28:20</a> &ndash; Code Review findet den Rabattfehler bei genau zehn Kisten</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t12">
+      <span class="trick-num">12</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">10 · Gib Claude eine Zahl</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1767" target="_blank" rel="noopener">ab 29:27</a></div>
+        <p>Optimieren braucht eine messbare Zahl: Startseite von 2,3 s auf unter 0,5 s, nach jeder Änderung messen, Aussehen unverändert. Ergebnis 0,1 s (Datei wurde 40-mal gelesen). Bei längeren Läufen <span class="inline-code">/goal</span> mit Obergrenze, z. B. 20 Runden. «90% überzeugender» ist keine Zahl.</p>
+      </div>
+    </div>
+    <div class="trick" id="t13">
+      <span class="trick-num">13</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">11 · Lass dir alles erklären</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1862" target="_blank" rel="noopener">ab 31:02</a></div>
+        <p>Artefakt als klickbare Erklärseite, sechs Stationen einer Bestellung. Die Seite behauptete 11 s Ladezeit, gemessen waren 2,3, also auch Erklärungen prüfen. Wichtig: wo liegen die Daten, was passiert bei Ausfall, wie schaltet man ab. Öffentliche Links sind für alle offen.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/7.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/7.jpg" alt="Artefakt: Bestellablauf in sechs Stationen" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=1888" target="_blank" rel="noopener">31:28</a> &ndash; Artefakt: Bestellablauf in sechs Stationen</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="trick" id="t14">
+      <span class="trick-num">14</span>
+      <div>
+        <div class="trick-title-row"><p class="trick-title">12 · Trau Claude grössere Aufgaben zu</p><a class="trick-time" href="https://youtu.be/szLRVvrp6eU?t=1960" target="_blank" rel="noopener">ab 32:40</a></div>
+        <p>Alte Urteile stammen von alten Modellen. Kleiner Auftrag behebt nur den 31. Februar, grosser Auftrag («jeden Weg zu falschen Bestellungen beheben, mit Tests absichern») schliesst alle Lücken, 18 Tests, und fragt nur Geschäftsentscheide (500 bestellt, 51 an Lager). Rund viermal teurer. Liste «später noch einmal» führen, aber erst gross denken, wenn Punkt 4 steht.</p>
+        <figure class="trick-fig">
+          <a href="assets/img/claude-code-erfinder-zwoelf-punkte/8.jpg" target="_blank" rel="noopener"><img class="trick-shot" src="assets/img/claude-code-erfinder-zwoelf-punkte/8.jpg" alt="Vorher/Jetzt nach dem grossen Auftrag" loading="lazy"></a>
+          <figcaption><a href="https://youtu.be/szLRVvrp6eU?t=2042" target="_blank" rel="noopener">34:02</a> &ndash; Vorher/Jetzt nach dem grossen Auftrag</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="kontextbox">
+    <strong>Fazit:</strong> Heute starten mit Auto Mode und «prüfe deine Arbeit». Diese Woche: Aufträge mit Ziel, Grund, Grenze, Ende und Grundsätze aufschreiben. Danach eine Routine. Fast nichts davon ist Programmieren, sondern gute Führung.
+  </div>
+
+  <footer>
+    Zusammengefasst aus dem Video-Transkript f&uuml;r das Selbststudium &middot;
+    <a href="https://youtu.be/szLRVvrp6eU" target="_blank" rel="noopener">Video ansehen</a>
+  </footer>
+</div>
